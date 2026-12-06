@@ -1,0 +1,9 @@
+03:00 KAYIP MALIKANE V8
+
+Windows: ZIP dosyasini tamamen ayikla. Node.js 20+ kuruluysa BASLAT.bat dosyasina cift tikla. Tarayici acilmazsa http://localhost:8080 adresini ac. Sunucu penceresini kapatma. Alternatif: klasorde CMD ac, node server.js yaz.
+
+Ayni Wi-Fi: bilgisayarin yerel IPv4 adresini ipconfig komutuyla bul. Telefon ve diger cihazlar ayni agdaysa http://BILGISAYAR_IP:8080 adresinden girebilir. Guvenlik duvarini kapatma; gerekirse guvenilir ozel agda Node.js icin izin ver.
+
+Internet: ZIP icindeki index.html, server.js, package.json ve render.yaml dosyalarini GitHub deposuna yukle. Render'da Node Web Service olarak depoyu bagla; Build Command: npm install, Start Command: npm start. Render'in verdigi HTTPS adresini tum oyuncular kullanmali. GitHub Pages tek basina Node sunucusunu calistirmaz. Kisisel ad yerine takma ad kullan; oda kodunu yalnizca tanidigin kisilerle paylas.
+
+HTML tek basina acilirsa tek oyunculu oyun calisir; cok oyunculu mod genel PeerJS hizmetini dener ve baglanti garanti degildir. Ozel sunucu modu icin oyunu sunucu adresinden ac.
